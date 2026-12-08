@@ -1,0 +1,186 @@
+<style>
+  [data-the-crew-footer] .crew-footer {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    background: #21274e;
+    color: #fffae3;
+    font-family: "Articulat CF Normal", Arial, sans-serif;
+    padding: clamp(26px, 3vw, 42px) clamp(20px, 5vw, 72px);
+  }
+
+  [data-the-crew-footer] .crew-footer-inner {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(130px, 180px) minmax(210px, 1fr) minmax(210px, 1fr) minmax(150px, 180px);
+    align-items: center;
+    gap: clamp(20px, 3.5vw, 52px);
+  }
+
+  [data-the-crew-footer] .crew-footer-brand,
+  [data-the-crew-footer] .crew-footer-brand:visited {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: fit-content;
+    text-decoration: none;
+  }
+
+  [data-the-crew-footer] .crew-footer-brand img {
+    width: clamp(110px, 9vw, 150px);
+    height: clamp(110px, 9vw, 150px);
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+    display: block;
+  }
+
+  [data-the-crew-footer] .crew-footer-column,
+  [data-the-crew-footer] .crew-footer-social {
+    min-width: 0;
+  }
+
+  [data-the-crew-footer] .crew-footer-column h2,
+  [data-the-crew-footer] .crew-footer-social h2 {
+    margin: 0 0 9px;
+    color: #fffae3;
+    font-family: "Articulat CF Heavy", Arial, sans-serif;
+    font-size: clamp(16px, 1.25vw, 20px);
+    line-height: 1.2;
+  }
+
+  [data-the-crew-footer] .crew-footer-column p {
+    margin: 3px 0;
+    color: #fffae3;
+    font-size: clamp(14px, 1.08vw, 17px);
+    line-height: 1.35;
+  }
+
+  [data-the-crew-footer] .crew-footer-column a,
+  [data-the-crew-footer] .crew-footer-column a:visited {
+    display: inline-block;
+    margin-top: 7px;
+    color: #fffae3;
+    font-size: clamp(14px, 1.08vw, 17px);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  [data-the-crew-footer] .crew-footer-legal {
+    margin: clamp(18px, 2.2vw, 28px) 0 0;
+    color: #fffae3;
+    text-align: center;
+    font-size: clamp(12px, 0.95vw, 14px);
+    line-height: 1.45;
+    opacity: 0.88;
+  }
+
+  [data-the-crew-footer] .crew-footer-social {
+    text-align: center;
+  }
+
+  [data-the-crew-footer] .crew-footer-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  [data-the-crew-footer] .crew-footer-social-links a,
+  [data-the-crew-footer] .crew-footer-social-links a:visited {
+    width: 42px;
+    height: 42px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 250, 227, 0.62);
+    border-radius: 50%;
+    color: #fffae3;
+    text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+  }
+
+  [data-the-crew-footer] .crew-footer-social-links a:hover,
+  [data-the-crew-footer] .crew-footer-social-links a:focus-visible {
+    background: #fffae3;
+    color: #21274e;
+    transform: translateY(-2px);
+  }
+
+  [data-the-crew-footer] .crew-footer-social-links svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  @media (max-width: 900px) {
+    [data-the-crew-footer] .crew-footer-inner {
+      grid-template-columns: 130px 1fr 1fr;
+    }
+
+    [data-the-crew-footer] .crew-footer-social {
+      grid-column: 2 / 4;
+    }
+  }
+
+  @media (max-width: 620px) {
+    [data-the-crew-footer] .crew-footer {
+      padding: 32px 20px;
+    }
+
+    [data-the-crew-footer] .crew-footer-inner {
+      grid-template-columns: 1fr;
+      gap: 22px;
+      text-align: center;
+    }
+
+    [data-the-crew-footer] .crew-footer-brand {
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    [data-the-crew-footer] .crew-footer-social {
+      grid-column: auto;
+    }
+  }
+</style>
+
+<footer class="crew-footer" id="theCrew" role="contentinfo">
+  <div class="crew-footer-inner">
+    <a class="crew-footer-brand" href="/index.html" aria-label="Campus By Night - The Crew ODV">
+      <img src="/assets/images/the-crew-logo.svg" alt="The Crew ODV" width="220" height="220">
+    </a>
+
+    <section class="crew-footer-column" aria-labelledby="crew-footer-association">
+      <h2 id="crew-footer-association">Associazione Organizzativa</h2>
+      <p><strong>The Crew ODV</strong></p>
+      <p>Via San Vitale 40/3/D</p>
+      <p>Bologna, 40125</p>
+    </section>
+
+    <section class="crew-footer-column" aria-label="Informazioni fiscali e sito">
+      <p><strong>C.F.</strong> 91217420370</p>
+    </section>
+
+    <section class="crew-footer-social" aria-label="Seguici">
+      <h2>Seguici su:</h2>
+      <div class="crew-footer-social-links">
+        <a href="https://www.facebook.com/CampusByNight" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.2V6.8c0-.7.5-1.1 1.2-1.1h2V2.4c-.7-.1-1.6-.2-2.4-.2-2.5 0-4.2 1.5-4.2 4.3v1.7H7.7v3.6h3.1v9.8h3.8v-9.8h3.1l.5-3.6H14z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/_campusbynight_" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm9.8 1.5a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/c/CampusByNight" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <p class="crew-footer-legal">&copy; 2026 The Crew ODV &ndash; Il sito campusbynight.it appartiene ed &egrave; gestito da The Crew ODV</p>
+</footer>
